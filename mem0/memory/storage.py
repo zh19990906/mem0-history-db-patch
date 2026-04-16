@@ -1,7 +1,6 @@
 from sqlalchemy import create_engine, Column, String, Text, DateTime, Integer
 from sqlalchemy.engine.url import make_url
-from sqlalchemy.ext.declarative import declarative_base
-from sqlalchemy.orm import sessionmaker, scoped_session
+from sqlalchemy.orm import sessionmaker, scoped_session, declarative_base
 from sqlalchemy.sql import func
 from typing import Optional, List, Dict, Any
 
